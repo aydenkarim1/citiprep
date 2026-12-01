@@ -3,89 +3,106 @@
 // [Square brackets] mark facts only you know. The page highlights them.
 window.PREP = {
   updated: "1 Dec 2026",
-  cvSource: "Built from your September CV (the closest match to what Mark read out), your Workday form and your own files. Check it against the exact CV you sent Mark.",
+  cvSource: "Compared against the CV Citi has (AydenKarimCVSales).",
+
+  // The whole CV, shown thin beside the cards. Spans with k light up when you're on that card.
+  cvDoc: [
+    { type: "name", spans: [{ t: "Ayden Karim" }] },
+    { type: "h", spans: [{ t: "Education" }] },
+    { type: "role", spans: [{ t: "Imperial College London", b: true }, { t: " | AI soc lead, IC PE society member, IC Consulting Associate (Qualitas Funds Case)", k: ["ic1"] }] },
+    { type: "p", spans: [{ t: "MEng in Design Engineering (2024-2028) | Predicted First Class Honours", k: ["ed1"] }] },
+    { type: "p", spans: [{ t: "Highgate School", b: true }, { t: " | A levels: Maths, Physics and Design Engineering (A,A,A) | GCSE: (10 grade 9s, top 5% in cohort)" }] },
+    { type: "h", spans: [{ t: "Relevant experience" }] },
+    { type: "role", spans: [{ t: "Kyma Capital", b: true }, { t: " | Incoming Analyst, Distressed Debt Hedgefund · Starting October 2026", k: ["td1"] }] },
+    { type: "li", spans: [{ t: "Converted a one week trial at a distressed debt hedge fund into a full time offer, building a tool that ingests live deal data and maps issuer capital structures to identify where value breaks across the debt stack.", k: ["ky1"] }] },
+    { type: "role", spans: [{ t: "Rianta Capital", b: true }, { t: " | Data Analyst, Family Office Venture Capital · July 2026 - October 2026", k: ["td1"] }] },
+    { type: "li", spans: [{ t: "Evaluated a £10m Series A investment in Lucky Saint, building a six-channel operating model through FY28E and assessing the company's growth, margin and funding assumptions.", k: ["ls1"] }] },
+    { type: "li", spans: [{ t: "Presented analysis showing that downside assumptions delayed breakeven by a year and increased peak funding requirements by £3m, supporting discussions around valuation, investment structure and further diligence.", k: ["ls2"] }] },
+    { type: "li", spans: [{ t: "Worked directly with the investment team to understand how information was consumed and built internal tools that reduced portfolio modelling time by 3x.", k: ["ra3"] }] },
+    { type: "li", spans: [{ t: "Developed a portfolio-news product through weekly feedback with investors, improving measured digest accuracy from 50% to 92% against five weeks of partner digests.", k: ["ra4"] }] },
+    { type: "role", spans: [{ t: "Vega Investments", b: true }, { t: " (Apollo Backed) | Product & Growth Intern, Private Equity fintech · April 2026 - July 2026", k: ["td1"] }] },
+    { type: "li", spans: [{ t: "Worked across product and growth at a 30-person private-markets fintech serving GPs and their investors, gaining exposure to the fundraising and LP experience around large institutional funds.", k: ["vg0"] }] },
+    { type: "li", spans: [{ t: "Designed the UI and system architecture for the investor portal's login/onboarding task manager, enabling GPs to configure terms & conditions, NPS surveys, and announcements per investor segment. Live on Apollo & Motive Cptl.", k: ["vg2"] }] },
+    { type: "li", spans: [{ t: "Secured Vega as title sponsor for Imperial's AI Agent hackathon, overseeing all logistics and people operations.", k: ["hk1"] }] },
+    { type: "li", spans: [{ t: "Received return offer for a 6 month placement in Vega's upcoming New York office.", k: ["ny1"] }] },
+    { type: "role", spans: [{ t: "Imperial Consulting Group", b: true }, { t: " | Associate Consultant, Case: Qualitas Funds · April 2026", k: ["icg", "td1"] }] },
+    { type: "li", spans: [{ t: "Led a five-person team delivering competitive benchmarking for Qualitas Funds, a real estate private equity firm with $1bn+ AUM, analysing capital raised and deployed across competitor funds.", k: ["icg"] }] },
+    { type: "li", spans: [{ t: "Managed a distributed team and consolidated separate workstreams into a presentation delivered within one month.", k: ["icg"] }] },
+    { type: "role", spans: [{ t: "PIMCO", b: true }, { t: " | Pimco Prep Programme · April 2026" }] },
+    { type: "li", spans: [{ t: "Completed PIMCO's prep programme covering the fixed income investment process, including the quantamental approach combining systematic models with fundamental credit analysis", k: ["pm1"] }] },
+    { type: "h", spans: [{ t: "Additional experience and leadership" }] },
+    { type: "li", spans: [{ t: "Tata Consultancy Services: Spring Intern, March 2026 | Prepared presentation about the role of GenAI at TCS", k: ["ev1"] }] },
+    { type: "li", spans: [{ t: "Events: AI in private equity summit 2026, McKinsey Unpacked, JP Morgan x Market Minds Competition (invite only)", k: ["ev1"] }] },
+    { type: "li", spans: [{ t: "Leadership: Headboy at Highgate School (2024), Arkwright Engineering Scholar (2024), Founder of Workbench Tutor", k: ["ld1"] }] }
+  ],
 
   // r: "high" = risky as written, "check" = know the facts, "ok" = fine.
   cv: [
-    { id: "ls1", sec: "Rianta: Lucky Saint (1 of 3)", r: "high",
-      t: "Built the investment model for a £10m Series A in Lucky Saint (UK alcohol-free beer): six-channel revenue build extended from management's three-year plan to FY28E, P&L to EBITDA, and a funding bridge that identified the FY25 cash trough as the constraint sizing the round.",
-      why: "Mark's standout line, so expect most follow ups here. It reads as if you built the model that sized the round. You told Mark the investment was already made and you mostly ran the Excel your manager set up. The Series A (over £10m) closed in January 2023, led by Beringea and JamJar.",
-      say: "Rianta had already invested. I rebuilt the investment case and stress tested it: on our base case, breakeven came a year later and the business needed about £3m more.",
+    { id: "ls1", sec: "Rianta: Lucky Saint, the model", r: "high",
+      t: "Evaluated a £10m Series A investment in Lucky Saint, building a six-channel operating model through FY28E and assessing the company's growth, margin and funding assumptions.",
+      why: "Mark's standout line, so expect the most follow ups here. 'Evaluated a £10m Series A investment' reads as if Rianta was deciding whether to invest. You told Mark the investment was already made and you mostly ran the Excel your manager set up. The Series A (over £10m) closed in January 2023, led by Beringea and JamJar.",
+      say: "Rianta had already invested in Lucky Saint. I built out the operating model to 2028 across six channels and stress tested the growth, margin and funding assumptions.",
       probes: [
-        { q: "Walk me through the model.", a: "It follows how the business makes money. Revenue built channel by channel, six of them, each as volume times price. Then cost of goods to get gross margin. Then overheads, marketing the biggest, down to EBITDA. Then cash: working capital, because supermarkets pay weeks after delivery and you hold stock, plus spending on things like draught equipment. The funding bridge shows cash year by year, and the lowest point, the trough, is how much money the business needs. We started from management's three year plan and extended it to FY28." },
+        { q: "Walk me through the model.", a: "It follows how the business makes money. Revenue built channel by channel, six of them, each as volume times price. Then cost of goods to get gross margin. Then overheads, marketing the biggest, down to EBITDA. Then cash: working capital, because supermarkets pay weeks after delivery and you hold stock, plus spending on things like draught equipment. That shows cash year by year, and the lowest point is how much money the business needs. We took management's plan and extended it to FY28." },
         { q: "What were the six channels?", a: "[The six.] If you can't remember all of them, name the main ones and say so: draught in pubs, supermarkets, online." },
-        { q: "What's a funding bridge?", a: "A year by year walk of the cash: start with cash, add EBITDA, take off working capital and capex, add money raised. It shows when cash runs lowest and how much funding covers it." },
-        { q: "What's a cash trough, and why did FY25 matter?", a: "The lowest point of cash before the business turns cash positive. A round has to cover it plus a buffer. In the plan the low point came in FY25, so that's what set the size of the round." },
+        { q: "What's an operating model?", a: "A forecast of how the business runs: revenue by channel, costs, profit and cash, year by year. You change the assumptions and see what happens to profit, cash and how much funding it needs." },
+        { q: "What were the growth, margin and funding assumptions?", a: "Growth: how fast each channel grows. Margin: gross margin rising as the business scales [management's figures, only if you know them]. Funding: how much cash it burns before breaking even, and whether the money raised covers that." },
         { q: "What does FY28E mean?", a: "Financial year 2028, estimated. Lucky Saint's year ends in June, so FY28 runs July 2027 to June 2028." },
-        { q: "Did Rianta lead the Series A?", a: "No. The Series A, over £10m in January 2023, was led by Beringea and JamJar. [Rianta's part, only if you know it.]" },
-        { q: "Which part was yours, and which was your manager's?", a: "[I built ... My manager set ...] The calls, like the base case haircut and the recommendation, were the team's, so I say 'we' for those." }
+        { q: "Did Rianta invest in the Series A?", a: "The Series A, over £10m in January 2023, was led by Beringea and JamJar. [Rianta's part, only if you know it.] My work came after the investment was made." },
+        { q: "Which part was yours, and which was your manager's?", a: "[I built ... My manager set ...] The calls, like the downside case and what to do about it, were the team's, so I say 'we' for those." }
       ],
       fill: ["The six channels", "Your part vs your manager's", "Rianta's part in the round, if you know"] },
 
-    { id: "ls2", sec: "Rianta: Lucky Saint (2 of 3)", r: "high",
-      t: "Ran four parallel cases instead of one toggle. Base case cut growth 25% and delayed the 34% to 56% gross margin expansion by two years, moving breakeven from FY26 to FY27 and adding £3m to peak funding need.",
-      why: "Every number here is a follow up. Know why 25%, what drives the margin, and how the £3m falls out of the funding bridge.",
-      say: "We ran four cases side by side. In our base case growth was 25% lower and the margin gains came two years later, so breakeven moved from FY26 to FY27 and the peak funding need went up about £3m.",
+    { id: "ls2", sec: "Rianta: Lucky Saint, the finding", r: "high",
+      t: "Presented analysis showing that downside assumptions delayed breakeven by a year and increased peak funding requirements by £3m, supporting discussions around valuation, investment structure and further diligence.",
+      why: "Every part of this is a follow up: who you presented to, what the downside assumed, how the £3m falls out, and what the discussions led to.",
+      say: "In our downside case, breakeven came a year later and the business needed about £3m more at its low point. That fed the team's discussion on price, structure and what to check next.",
       probes: [
-        { q: "Why four cases instead of one toggle?", a: "With a toggle you see one scenario at a time and it's easy to leave the model on the wrong one. Side by side, you compare breakeven, peak funding and returns at a glance, which is what the people deciding want. The four were [management, base, downside, upside: confirm]." },
-        { q: "Why cut growth by 25%?", a: "[Your reason and the evidence behind it, for example draught rollout running slower than the plan assumed.] Management plans are usually optimistic, so the base case is the one you'd actually bet on." },
-        { q: "Why would gross margin go from 34% to 56%?", a: "In management's plan it came from [their drivers]. For a drinks brand, margin usually improves with scale, because each litre gets cheaper to brew, pack and ship; with better pricing and less discounting; and with more sales through higher margin channels. That's why the margin bridge was one of the two things to check." },
-        { q: "How did you get to the extra £3m?", a: "From the funding bridge. Slower growth and later margin gains mean bigger losses for longer before breakeven, so the cash line dips deeper. The gap between the lowest points in the two cases was about £3m." },
-        { q: "What does breakeven mean in your model?", a: "[EBITDA breakeven, the first year EBITDA turns positive: confirm.] Cash breakeven usually comes later, because a growing business keeps putting money into stock, unpaid invoices and equipment." }
-      ],
-      fill: ["The four cases", "Why 25%", "EBITDA or cash breakeven"] },
-
-    { id: "ls3", sec: "Rianta: Lucky Saint (3 of 3)", r: "high",
-      t: "Recommended a lower entry or a structured instrument rather than passing, with diligence on draught rollout velocity and the gross margin bridge. Also built an AI tool that provides a framework that cut portfolio modelling time 3x and the agent triaging inbound deals from news and social signals.",
-      why: "The recommendation was the team's. The AI sentence is the riskiest part: your own Day One brief (17 Aug) lists the inbound deal agent as already live before you joined. Only keep the 3x tool if you can explain exactly what it did.",
-      say: "Our view was to back it at a lower price or with protection, not walk away, and to check draught rollout and the margin plan first.",
-      probes: [
-        { q: "Why a lower entry or a structure, instead of passing?", a: "Because the issue was price and timing, not the business. Strong brand, the leading independent in a growing category, so passing meant walking away from the leader. But on our base case it needed more money and took longer, so you'd pay less per share or protect the downside." },
-        { q: "What's a structured instrument?", a: "An investment with protection built in. The common one is preference shares with a liquidation preference: you get your money back before ordinary shareholders if it goes badly. Others are convertible notes, or a ratchet that gives you more shares if targets are missed." },
-        { q: "What's draught rollout velocity?", a: "How fast pubs put it on tap, and how much each tap sells. Draught is where people try it like a normal pint and where the brand gets seen, but every new tap costs money and sales time. If rollout is slower, growth is slower and breakeven moves out." },
-        { q: "What's a gross margin bridge?", a: "A walk from today's margin to the target, showing how much each driver adds: price, mix, cost per litre, logistics. It shows which assumptions the margin depends on." },
-        { q: "How is Lucky Saint doing now against your model?", a: "The latest public accounts run to June 2025: £21.7m of revenue over 18 months, still loss making, cumulative losses past £20m. So it hadn't broken even by FY25, which fits both cases. The real test is FY26, the year management's plan had breakeven; those accounts are due by the end of March. If I had the monthly numbers, I'd check draught taps and gross margin against plan first." },
-        { q: "Tell me about the AI tool that cut modelling time 3x.", a: "[Only if you can explain it exactly: what it did, who used it, how you measured 3x.] If not, drop it." },
-        { q: "Did you build the deal agent?", a: "[True answer.] Safe version: it was already running when I joined, and I worked on it." },
+        { q: "Who did you present it to?", a: "[Who: your manager, the venture team, the partners?]" },
+        { q: "What did the downside assume?", a: "[Your assumptions. If true: growth about 25% below management's plan, and the margin gains arriving two years later.]" },
+        { q: "How did you get to the extra £3m?", a: "From the cash forecast. Slower growth and later margin gains mean bigger losses for longer before breakeven, so the cash line dips deeper. The gap between the lowest points in the two cases was about £3m." },
+        { q: "What's peak funding requirement?", a: "The most money the business needs before it turns cash positive: the lowest point of its cash line. A round has to cover it plus a buffer, or the company runs out of money before it breaks even." },
+        { q: "What does breakeven mean in your model?", a: "[EBITDA breakeven, the first year EBITDA turns positive: confirm.] Cash breakeven usually comes later, because a growing business keeps putting money into stock, unpaid invoices and equipment." },
+        { q: "What came out of the discussions on valuation and structure?", a: "[What the team concluded.] The usual options are paying less per share, or a structure that protects the downside, like preference shares that get paid back first." },
+        { q: "What further diligence?", a: "[What you'd check.] The obvious two: how fast pubs put it on tap, and whether the margin plan holds." },
+        { q: "How is Lucky Saint doing now against your model?", a: "The latest public accounts run to June 2025: £21.7m of revenue over 18 months, still loss making, cumulative losses past £20m. So it hadn't broken even by FY25. The next accounts, to June 2026, are due by the end of March. If I had the monthly numbers, I'd check draught taps and gross margin against plan first." },
         { q: "How would a bank help a business like Lucky Saint?", a: "It's a small version of your clients' problem. It brews in Bavaria and sells in the UK, so it likely pays its brewer in euros, sells in pounds on payment terms, and has cash tied up in stock and unpaid invoices. A bank could fix the exchange rate with forwards, pay the brewer early through supplier finance, or advance cash against supermarket invoices. Too small for Citi Services, but the same problem at a multinational's scale." }
       ],
-      fill: ["Did anyone act on the recommendation?", "The 3x tool: keep or drop?", "Your part in the deal agent"] },
+      fill: ["Who you presented to", "The downside assumptions", "What the team decided"] },
 
-    { id: "vg1", sec: "Vega: the agent", r: "high",
-      t: "Built the agentic intake system converting unstructured LP subscription documents into digital questionnaires, cutting time to subscribe to Apollo's Fund XI, a $2bn vehicle, by 16.8x. (Workday form: 'Led a team of 5 engineers' and '~17x'.)",
-      why: "Three problems. 'Built': your 25 June notes say AlphaStream would create the schemas. 'Time to subscribe': the 17x is the time to digitise a fund's documents. '$2bn': Fund XI targets $22bn to $25bn.",
-      say: "I worked on an agent that turns a fund's 56 page subscription document into a digital questionnaire. It cut the time to digitise a fund about 17 times, and it's live on three funds including Fund XI.",
+    { id: "ra3", sec: "Rianta: internal tools, 3x", r: "high",
+      t: "Worked directly with the investment team to understand how information was consumed and built internal tools that reduced portfolio modelling time by 3x.",
+      why: "Know exactly what the tools did and how you measured 3x. Your Day One brief says you joined a small AI team under Kiara, so say 'I built' only for what you built.",
+      say: "I sat with the investment team to see how they used information, and built [the tools] that cut the time to model a portfolio company by about three times.",
       probes: [
-        { q: "What's a subscription document?", a: "The form an investor fills in to commit money to a fund: who they are, tax status, where the money comes from, money laundering checks. Apollo's runs to 56 pages, and which questions apply depends on the investor." },
-        { q: "What did the AI do, and what did people do?", a: "The agent did the first pass: read the PDF, pulled out the questions and the rules for who sees what, and drafted the questionnaire. A person checked it, especially the tax and money laundering answers, before it went live." },
-        { q: "Who built the agent?", a: "[Exact split: you, Vega's engineers, AlphaStream.]" },
-        { q: "17x from what to what?", a: "[Before] down to [after] to turn one fund's documents into a working questionnaire." },
-        { q: "How big is Fund XI?", a: "Apollo's flagship buyout fund, targeting $22bn to $25bn. [What the $2bn on your CV refers to, or say it's a typo.]" },
-        { q: "How does an intern lead five engineers?", a: "I didn't manage them. I worked alongside them and owned the product side: turning what Apollo's team needed into what got built." }
+        { q: "What tools did you build?", a: "[What they did, and who used them.]" },
+        { q: "How did you measure 3x?", a: "[Before and after: a model took X before, Y after.]" },
+        { q: "What did you learn about how the team consumed information?", a: "[One real example.]" }
       ],
-      fill: ["Who built what", "Before and after times", "What the $2bn refers to"] },
+      fill: ["The tools", "How you measured 3x"] },
+
+    { id: "ra4", sec: "Rianta: portfolio news product", r: "high",
+      t: "Developed a portfolio-news product through weekly feedback with investors, improving measured digest accuracy from 50% to 92% against five weeks of partner digests.",
+      why: "Your Day One brief lists a portfolio news tool as live before you joined, so 'developed' should mean you improved it. Know what 'digest accuracy' means and how the five weeks of partner digests were used.",
+      say: "I improved the firm's portfolio news digest using weekly feedback from the investors, taking measured accuracy from 50% to 92% over five weeks.",
+      probes: [
+        { q: "What does digest accuracy mean?", a: "[Your definition, for example the share of articles in the digest that were really about our companies and worth reading.]" },
+        { q: "How did you measure it against the partner digests?", a: "[How the five weeks of partner digests were used as the benchmark.]" },
+        { q: "What changed to get from 50% to 92%?", a: "[What you changed. If true: checks on company names, because company names clash with everyday words.]" },
+        { q: "Was it your product?", a: "[True answer.] Safe version: the tool existed when I joined; I rebuilt how it picked articles, working from the investors' weekly feedback." }
+      ],
+      fill: ["What accuracy means", "How you measured it", "What you changed"] },
 
     { id: "td1", sec: "Titles and dates", r: "high",
-      t: "Vega: 'Product & Growth Intern, April to July 2026' (Sept CV) or 'Product Manager Intern, March to July 2026' (Workday). Rianta: 'July to October 2026'. Kyma: 'starting October 2026' (Sept CV) or 'Winter Analyst, from 11/2026' (Workday).",
-      why: "Banks check dates and titles with past employers before an offer. Your Vega offer email says Product Operations Intern, starting 13 May 2026. Kiara's email has your Rianta start as Monday 17 August 2026. March to April was Verafind.",
+      t: "Kyma: Incoming Analyst, starting October 2026. Rianta: Data Analyst, July 2026 to October 2026. Vega: Product & Growth Intern, April 2026 to July 2026. Imperial Consulting Group: April 2026.",
+      why: "Banks check dates and titles with past employers before an offer. Your Vega offer email says Product Operations Intern, starting 13 May 2026. Kiara's email has your Rianta start as Monday 17 August 2026. Vega and the Qualitas case both say April 2026.",
       say: "If he asks, give the true dates and title calmly. Don't volunteer the differences.",
       probes: [
         { q: "What was your title at Vega?", a: "Product operations intern." },
-        { q: "When were you at Vega and Rianta?", a: "Vega from May to [end], Rianta from mid August to [end], and Kyma since November." },
+        { q: "When were you at Vega and Rianta?", a: "Vega from May to [end], Rianta from mid August to [end], and Kyma since [start]." },
         { q: "How did you fit all this around your degree?", a: "[True answer: summers, which days in term, rough hours.]" }
       ],
-      fill: ["Vega end date", "Rianta end date", "Kyma days and hours in term"] },
-
-    { id: "ra1", sec: "Rianta: the AI work", r: "high",
-      t: "Workday form: 'Built the Rianta Newsletter, an automated web scraping tool ... article precision from 55% to 94% ... coverage 2.5x'. Another CV: 'Spearheaded and sole hire for the AI transformation'.",
-      why: "Your Day One brief lists a portfolio news tool and the deal agent as live before you joined, with Kiara as the AI lead. 'Built', 'spearheaded' and 'sole hire' won't survive a reference check. 'Improved' and 'worked on' will.",
-      say: "I joined their small AI team as the hands on builder under the AI lead, working on the deal agent, the portfolio news tool and a firm wide knowledge base.",
-      probes: [
-        { q: "What did AI transformation mean in practice?", a: "Tools the investment team uses every week: an agent that reads inbound pitches, a tracker for news on portfolio companies, and a searchable knowledge base of what the firm holds, built with strict rules on what data goes in. [Your part.]" },
-        { q: "How did you get precision from 55% to 94%?", a: "Precision is the share of articles really about our companies. Company names clash with everyday words, so rule based checks on names cut the false matches. [Only if this was your work.]" },
-        { q: "What was the knowledge base, and what did you do on it?", a: "One searchable place for the firm's documents and emails, so the team can ask questions and get answers with sources. It only took approved sources, personal mailboxes stayed out, and anything could be flagged and removed. [Your part, for example checking converted documents against the originals.]" }
-      ],
-      fill: ["What you built yourself", "Whether the 55% to 94% work was yours", "Your part in the knowledge base"] },
+      fill: ["Vega end date", "Rianta end date", "Kyma start date"] },
 
     { id: "ny1", sec: "Vega: New York offer", r: "high",
       t: "Received return offer for a 6 month placement in Vega's upcoming New York office.",
@@ -97,26 +114,30 @@ window.PREP = {
       ],
       fill: ["Is there a written offer?"] },
 
-    { id: "pf1", sec: "Profile", r: "high",
-      t: "Engineering student at Imperial College London pursuing a career in private markets. Conducted four investment roles alongside a full-time MEng, spanning fixed income, private equity, venture capital and distressed credit.",
-      why: "If Citi's version says private markets, Karim may ask why Services. 'Four investment roles' counts PIMCO (a short programme) and Vega (a fintech, not an investor).",
-      say: "My experience is in private markets, but what I've enjoyed most is the infrastructure under the deals: onboarding, data, money moving. That's Services.",
+    { id: "icg", sec: "Imperial Consulting Group: Qualitas", r: "check",
+      t: "Led a five-person team delivering competitive benchmarking for Qualitas Funds, a real estate private equity firm with $1bn+ AUM, analysing capital raised and deployed across competitor funds. Managed a distributed team and consolidated separate workstreams into a presentation delivered within one month.",
+      why: "Your best team and leadership story, and it's on the CV. Know what you found, how you split the work, and one moment that was hard.",
+      say: "I led five students benchmarking Qualitas Funds against its competitors: how much each had raised and how much it had actually invested. We delivered it as one presentation within a month.",
       probes: [
-        { q: "Your CV says private markets. Why Services?", a: "My experience so far is in private markets, so that's how it reads. What I've found is I'm more interested in the infrastructure under the deals than in picking them: onboarding investors, moving data, getting money where it needs to go. Services is that infrastructure at the biggest scale." },
-        { q: "Which four investment roles?", a: "PIMCO's programme on fixed income, Vega on the private equity side, Rianta in venture, and Kyma in distressed credit." }
+        { q: "What did you find?", a: "[The main finding, in one line.]" },
+        { q: "What's capital raised versus deployed?", a: "Raised is the money investors have committed to a fund. Deployed is how much of it has actually been invested. A big gap can mean the manager is struggling to find deals, or being disciplined." },
+        { q: "How did you lead the team?", a: "[How you split the work, kept it together, and handled one problem.]" },
+        { q: "What was hard about a distributed team?", a: "[One real moment, and what you did.]" },
+        { q: "Who did you present to?", a: "[Who at Qualitas.]" }
       ],
-      fill: [] },
+      fill: ["The main finding", "How you split the work", "One hard moment"] },
 
-    { id: "ed1", sec: "Education", r: "high",
-      t: "Workday form: 'Industrial Engineering'. Another CV: 'BEng in Industrial Design Engineering (2024 to 2027)'.",
-      why: "Citi's programme is for 2028 graduates. The truth is MEng Design Engineering, 2024 to 2028.",
-      say: "MEng Design Engineering at Imperial's Dyson School, graduating in 2028, predicted a first.",
+    { id: "vg0", sec: "Vega: what you did", r: "check",
+      t: "Worked across product and growth at a 30-person private-markets fintech serving GPs and their investors, gaining exposure to the fundraising and LP experience around large institutional funds.",
+      why: "Safe as written. Your AI agent work isn't on this CV, so if you bring it up, keep it modest and exact.",
+      say: "Vega is a 30 person startup backed by Apollo that builds tools for private equity firms and their investors. I worked across product and growth.",
       probes: [
-        { q: "When do you graduate?", a: "Summer 2028. It's a four year MEng." },
-        { q: "Why design engineering?", a: "It's engineering built around people: you work out what someone actually needs before you build anything. That's turned out to be the useful part in finance too." },
-        { q: "How's the degree going alongside work?", a: "On track for a first. [How you manage it.]" }
+        { q: "What does Vega do?", a: "Software for private equity firms and their investors: onboarding investors into funds, reporting, data rooms and an investor portal." },
+        { q: "What's a GP and an LP?", a: "The GP is the firm that runs the fund and invests the money. LPs are the investors: pension funds, insurers, wealthy families. They commit money and the GP calls it as deals happen." },
+        { q: "Your CV doesn't mention AI at Vega. Did you work on any?", a: "Yes, on an agent that turns a fund's 56 page subscription document into a digital questionnaire, with a person checking it. [Your part, and the before and after times.]" },
+        { q: "What did you do day to day?", a: "[Two or three things.]" }
       ],
-      fill: [] },
+      fill: ["Your part in the agent", "Day to day"] },
 
     { id: "vg2", sec: "Vega: the investor portal", r: "check",
       t: "Designed the UI and system architecture for the investor portal's login/onboarding task manager, enabling GPs to configure terms & conditions, NPS surveys, and announcements per investor segment. Live on Apollo & Motive Cptl.",
@@ -132,7 +153,7 @@ window.PREP = {
 
     { id: "ky1", sec: "Kyma", r: "check",
       t: "Converted a one week trial at a distressed debt hedge fund into a full time offer, building a tool that ingests live deal data and maps issuer capital structures to identify where value breaks across the debt stack.",
-      why: "Mark: keep Kyma to one line so Karim doesn't think you're really a hedge fund person. Know your real arrangement: winter analyst alongside the degree.",
+      why: "Mark: keep Kyma to one line so Karim doesn't think you're really a hedge fund person. Know your real arrangement alongside the degree.",
       say: "I'm their AI hire. I build a tool that shows who gets paid back first if a company goes bust, and where the money runs out.",
       probes: [
         { q: "What's a capital structure?", a: "All the ways a company is funded, in the order they get paid back: secured loans at the top, then bonds, then shareholders at the bottom." },
@@ -162,13 +183,33 @@ window.PREP = {
 
     { id: "ic1", sec: "Imperial extras", r: "check",
       t: "AI soc lead, IC PE society member, IC Consulting Associate (Qualitas Funds Case).",
-      why: "Your CVs disagree on AI Soc: lead or president.",
-      say: "Know one thing you did in each, or don't bring it up.",
+      why: "Know one thing you did in each, or don't bring them up.",
+      say: "AI society lead, PE society member, and the Qualitas case with the consulting group.",
       probes: [
-        { q: "What did you lead at AI Soc?", a: "[One thing.]" },
-        { q: "What was the Qualitas Funds case?", a: "[One line.]" }
+        { q: "What did you lead at AI Soc?", a: "[One thing.]" }
       ],
-      fill: ["AI Soc: lead or president", "Qualitas case in one line"] },
+      fill: ["One thing at AI Soc"] },
+
+    { id: "ed1", sec: "Education", r: "ok",
+      t: "MEng in Design Engineering (2024-2028) | Predicted First Class Honours",
+      why: "Correct as written.",
+      say: "MEng Design Engineering at Imperial's Dyson School, graduating in 2028, predicted a first.",
+      probes: [
+        { q: "When do you graduate?", a: "Summer 2028. It's a four year MEng." },
+        { q: "Why design engineering?", a: "It's engineering built around people: you work out what someone actually needs before you build anything. That's turned out to be the useful part in finance too." },
+        { q: "How's the degree going alongside work?", a: "On track for a first. [How you manage it.]" }
+      ],
+      fill: [] },
+
+    { id: "hk1", sec: "Vega: hackathon", r: "ok",
+      t: "Secured Vega as title sponsor for Imperial's AI Agent hackathon, overseeing all logistics and people operations.",
+      why: "Good initiative and persuasion story.",
+      say: "I got Vega to sponsor Imperial's AI agent hackathon and ran the logistics.",
+      probes: [
+        { q: "How did you get Vega to sponsor it?", a: "[Who you pitched, and what Vega got out of it.]" },
+        { q: "How many people came?", a: "[Number.]" }
+      ],
+      fill: ["The pitch and the numbers"] },
 
     { id: "ld1", sec: "Leadership", r: "ok",
       t: "Headboy at Highgate School (2024), Arkwright Engineering Scholar (2024), Founder of Workbench Tutor.",
@@ -179,17 +220,7 @@ window.PREP = {
         { q: "What's an Arkwright scholarship?", a: "A national engineering scholarship for sixth formers, sponsored by industry." },
         { q: "Tell me about Workbench.", a: "A tutoring business: I tutor maths and further maths. [Size, and revenue or profit.]" }
       ],
-      fill: ["Head boy story"] },
-
-    { id: "hk1", sec: "Vega: hackathon", r: "ok",
-      t: "Organised Vega as title sponsor for Imperial's AI Agent hackathon, overseeing all logistics and people operations.",
-      why: "Good initiative and persuasion story.",
-      say: "I got Vega to sponsor Imperial's AI agent hackathon and ran the logistics.",
-      probes: [
-        { q: "How did you get Vega to sponsor it?", a: "[Who you pitched, and what Vega got out of it.]" },
-        { q: "How many people came?", a: "[Number.]" }
-      ],
-      fill: ["The pitch and the numbers"] }
+      fill: ["Head boy story"] }
   ],
 
   groups: [
@@ -207,11 +238,11 @@ window.PREP = {
       tailor: [
         "Mark: lead with the Vega portal (every investor sees the right terms for their jurisdiction: cross border rules and client experience) and Lucky Saint as the finance story. Kyma gets one line.",
         "Ryan: make the link to Services personal, through work that touched it. Vega's investor onboarding is the closest thing to Services you've done.",
-        "End on why scale: apart from the PIMCO programme, everywhere you've worked has had under 40 people. Now you want cross border work, global clients and a bank's controls.",
-        "Say less than the CV: 'worked on' the agent, 'about 17 times', true titles if he asks."
+        "End on why scale: apart from the PIMCO programme, everywhere you've worked has been small (Vega was 30 people). Now you want cross border work, global clients and a bank's controls.",
+        "Say less than the CV. The Vega agent isn't on your CV: if you mention it, say 'worked on' and only numbers you can back up."
       ],
-      ev: ["Imperial, MEng Design Engineering, 2028", "Vega: the agent (56 page document, about 17x faster to digitise, three funds incl. Fund XI) and the portal terms logic", "Rianta: Lucky Saint case (breakeven FY27 not FY26, about £3m more) and the small AI team", "Kyma: AI hire, capital structure tool", "PIMCO and TCS programmes, head boy, Arkwright"],
-      avoid: ["Leading with Kyma: it reads as hedge fund", "'Led 5 engineers', '$2bn', 'time to subscribe'", "Going over two minutes"] },
+      ev: ["Imperial, MEng Design Engineering, 2028", "Vega: 30 person fintech backed by Apollo; the portal terms logic", "Rianta: Lucky Saint (downside: breakeven a year later, £3m more); news digest 50% to 92%; tools that cut modelling time 3x", "Imperial Consulting Group: led five people benchmarking Qualitas", "Kyma: AI hire, capital structure tool"],
+      avoid: ["Leading with Kyma: it reads as hedge fund", "Numbers you can't explain yet (3x, 50% to 92%)", "Going over two minutes"] },
 
     { id: "q2", g: "core", lab: "What do you know about our team?", t: 45,
       q: "What do you know about what our team does?",
@@ -229,29 +260,30 @@ window.PREP = {
       q: "Tell me about a time you used data or analysis to make a decision or find an opportunity.",
       tests: "The JD's 'analyse client data to identify opportunities'. Mark: show the decision points, what you chose, why, and what you'd change.",
       tailor: [
-        "Lucky Saint fits best: four cases side by side, base case moved breakeven a year and added about £3m, so the view was a lower entry or protection rather than passing.",
+        "Lucky Saint fits best, and it's on your CV: the downside case moved breakeven a year and added £3m to peak funding, which fed the discussion on price, structure and diligence.",
+        "Or the news digest: weekly feedback from investors, accuracy measured against five weeks of partner digests, 50% to 92%.",
         "Link it to the job: the same skill as spotting which clients would benefit from supply chain finance.",
         "Keep 'we' for the team's calls."
       ],
-      ev: ["Lucky Saint model", "Rianta news tool precision, 55% to 94% (only if yours)"],
-      avoid: ["Claiming the recommendation as yours alone"] },
+      ev: ["Lucky Saint model", "Rianta news digest, 50% to 92%"],
+      avoid: ["Claiming the team's conclusion as yours alone"] },
 
     { id: "q4", g: "core", lab: "Presenting to someone senior", t: 75,
       q: "Tell me about a time you presented something complex to someone senior.",
       tests: "The JD's 'reports and presentations for senior leadership'. Mark: audience first, executive summary, then the detail they need.",
       tailor: [
-        "Lucky Saint in 20 seconds: good brand in a growing category, but breakeven a year later and about £3m more needed, so back it at a lower price or with protection; check draught and margin first.",
-        "Rianta: weekly outputs to the venture partners and the family, who wanted different things (only if true).",
+        "Your CV says you presented the Lucky Saint analysis. In 20 seconds: good brand in a growing category, but on the downside case breakeven comes a year later and it needs £3m more, so think about price, structure and what to check first.",
+        "Or the Qualitas case: you pulled separate workstreams into one presentation within a month.",
         "PowerPoint: say you're comfortable with it, and you change the format only when the audience wants something different."
       ],
-      ev: ["Lucky Saint conclusion", "Rianta weekly presentations", "TCS presentation on GenAI"],
+      ev: ["Lucky Saint presentation", "Qualitas presentation", "TCS presentation on GenAI"],
       avoid: ["Saying you dislike PowerPoint"] },
 
     { id: "q5", g: "core", lab: "Your Excel", t: 45,
       q: "How good is your Excel?",
-      tests: "The JD asks for Excel: lookups and basic modelling. It isn't in your CV skills, so he may check. Honesty plus one real example.",
+      tests: "The JD asks for Excel: lookups and basic modelling. Honesty plus one real example.",
       tailor: [
-        "The Lucky Saint model was Excel: six channel revenue build, P&L to EBITDA, a funding bridge and four cases side by side.",
+        "The Lucky Saint operating model was Excel: six channels through FY28, down to profit and cash, with a downside case.",
         "Name only functions you've actually used, and say where you'd want to get faster."
       ],
       ev: ["Lucky Saint model"],
@@ -298,13 +330,13 @@ window.PREP = {
       tests: "AI that does real work. Karim sees no point in AI unless it improves productivity, and wants agentic AI in the back end, not a glorified Google (last year's intern).",
       tailor: [
         "Format: what, why AI, what it saved, the limit.",
-        "Vega: a 56 page subscription document becomes a digital questionnaire, about 17x faster to digitise a fund, live on three funds, and a person signs off the tax and money laundering answers.",
+        "On your CV: the Rianta news digest, built up from weekly investor feedback, accuracy 50% to 92% against five weeks of partner digests. Or the internal tools that cut portfolio modelling time 3x.",
+        "Not on your CV, but your strongest AI story: the Vega agent that turns a 56 page subscription document into a digital questionnaire, with a person signing off. Keep it exact.",
         "Mark: lead with control. Everyone at Citi wants to be the AI guru; show the owner, the review and the data.",
-        "Citi link: Ops Assist cut US onboarding document review from about an hour to 15 minutes. Khaliq: 99.9% accurate on 20 to 25 million payments a day still leaves 20,000 wrong.",
-        "Data controls: at Rianta and Kyma, data couldn't go into outside models, so you built around their rules."
+        "Citi link: Ops Assist cut US onboarding document review from about an hour to 15 minutes. Khaliq: 99.9% accurate on 20 to 25 million payments a day still leaves 20,000 wrong."
       ],
-      ev: ["Vega agent", "Rianta knowledge base (only your part)", "Kyma capital structure tool"],
-      avoid: ["'I built the agent' until you've settled who built what", "Implying Citi does what Vega does"] },
+      ev: ["Rianta news digest", "Rianta modelling tools", "Vega agent (not on your CV)"],
+      avoid: ["'I built' anything you didn't build yourself", "Implying Citi does what Vega does"] },
 
     { id: "q10", g: "more", lab: "Markets, linked to his team", t: 60,
       q: "What's going on in markets or the economy right now, and what does it mean for our clients?",
@@ -325,7 +357,7 @@ window.PREP = {
         "How it works: a big buyer approves its suppliers' invoices; the bank pays the suppliers early at a discount priced off the buyer's credit rating; the buyer can stretch its payment terms; the bank earns the discount.",
         "Why now: tariffs and the Middle East tie up cash, suppliers need liquidity, buyers want longer terms.",
         "Citi: Nirvana added 27,000 supplier relationships last year, 440,000 in total, by automating supplier onboarding. Don't call it AI.",
-        "Your link: onboarding is where programmes stall, the same problem as Vega's investor onboarding.",
+        "Your link: onboarding is where programmes stall, the same problem as investor onboarding at Vega.",
         "A number to have: £1.2bn of purchases a year, 30 more days of payment terms frees about £100m."
       ],
       ev: ["Vega onboarding"],
@@ -335,29 +367,29 @@ window.PREP = {
       q: "Tell me about a time you failed.",
       tests: "Honesty, ownership and what you changed. Mark: show the decision you made, why it made sense at the time, and what you'd do differently. Don't spin it into a strength.",
       tailor: [
-        "Candidates, pick a true one: the Rianta news tool's early precision (55%) losing the partners' trust; something at Vega; Funky Fridays.",
+        "Candidates, pick a true one: the news digest starting at 50% accuracy; something on the Qualitas case; Funky Fridays.",
         "Structure: the decision, why it made sense, what went wrong, what you did, what you'd do now."
       ],
-      ev: ["Rianta news tool", "Vega", "Funky Fridays"],
+      ev: ["Rianta news digest", "Qualitas case", "Funky Fridays"],
       avoid: ["A fake failure that's really a strength", "Blaming other people"] },
 
     { id: "q13", g: "more", lab: "A time you worked in a team", t: 90,
       q: "Tell me about a time you worked in a team.",
       tests: "Your role, how you handle different people, and the result. Karim's team sells, so relationships matter.",
       tailor: [
-        "Vega: you sat between five engineers and Apollo's investor relations team, the main users. Your role was turning what Apollo needed into what got built.",
-        "One moment of disagreement, and what you did about it.",
-        "Mark: collaboration, the feedback loop with users, how you tested.",
-        "Result: live on three funds, including Fund XI."
+        "Strongest, and on your CV: the Qualitas case. You led five people, a distributed team, and pulled separate workstreams into one presentation within a month.",
+        "One moment of disagreement or difficulty, and what you did about it.",
+        "Mark: collaboration, the feedback loop, how you checked the work.",
+        "Backup: Vega, between the engineers and Apollo's investor relations team."
       ],
-      ev: ["Vega", "Rianta AI team", "HERD co founders"],
-      avoid: ["'Led a team of 5 engineers'"] },
+      ev: ["Qualitas case", "Vega", "HERD co founders"],
+      avoid: ["Claiming you managed people you didn't"] },
 
     { id: "q14", g: "extra", lab: "Why a bank after small firms", t: 60,
       q: "You've worked at a startup, a family office and a hedge fund. Why a bank, and why now?",
       tests: "That this is a real choice. Mark's warning: don't let Karim leave thinking you're really a hedge fund person. He may ask whether you've applied to banks before.",
       tailor: [
-        "Everywhere has been under 40 people (PIMCO aside). Hands on, which you liked. Now you want scale: global clients, cross border flows, a bank's controls.",
+        "Everywhere has been small (Vega was 30 people; PIMCO was a programme). Hands on, which you liked. Now you want scale: global clients, cross border flows, a bank's controls.",
         "Kyma: tools for a handful of investors. Services: the same skills touch thousands of companies every day.",
         "Why now: this is the first year a summer analyst role is open to you. Before that, spring programmes."
       ],
@@ -377,14 +409,15 @@ window.PREP = {
 
     { id: "q16", g: "extra", lab: "The Lucky Saint work", t: 60,
       q: "Tell me about the Lucky Saint work.",
-      tests: "Mark's standout line. How you think: inputs, method, the decision, and honesty about your part. Your weak spot, so this gets the most practice.",
+      tests: "Mark's standout line. How you think: inputs, method, the finding, and honesty about your part. Your weak spot, so this gets the most practice.",
       tailor: [
-        "From your CV: six channels, management's three year plan extended to FY28, P&L to EBITDA, funding bridge; four cases; base case growth 25% lower and the margin going from 34% to 56% two years late; breakeven FY26 to FY27; about £3m more peak funding; a lower entry or protection rather than passing; check draught rollout and the margin bridge.",
-        "The truth: the investment was already made. You rebuilt and stress tested the case. 'We' for the team's calls.",
-        "Now: the latest accounts (18 months to June 2025) show £21.7m of revenue, still loss making. FY26 accounts are due by the end of March.",
+        "From your CV: a six channel operating model through FY28; growth, margin and funding assumptions; you presented that the downside delayed breakeven by a year and added £3m to peak funding; it fed discussions on valuation, structure and further diligence.",
+        "The truth: the investment was already made. You built out and stress tested the case. 'We' for the team's calls.",
+        "If he asks what the downside assumed: [your assumptions; if true, growth about 25% below plan and margin gains two years later].",
+        "Now: the latest accounts (18 months to June 2025) show £21.7m of revenue, still loss making. The FY26 accounts are due by the end of March.",
         "Bridge to Karim: it brews in Bavaria and sells in the UK, so euros out, pounds in, stock in transit and supermarket payment terms."
       ],
-      ev: ["The three Lucky Saint cards in the CV pass have 20 follow ups with answers"],
+      ev: ["The two Lucky Saint cards in the CV pass have 16 follow ups with answers"],
       avoid: ["Its share of Rianta's returns", "Internal numbers beyond what's on your CV"] }
   ],
 
@@ -417,7 +450,7 @@ window.PREP = {
       follow: "Do those clients need different products from US or European parents?" },
     { id: "a6", g: "more", topic: "Digital trade documents",
       q: "Now that the Electronic Trade Documents Act lets UK firms use digital bills, are your clients actually using Citi Digital Bill, or is paper still the norm?",
-      why: "His team's own topic, and it's your Vega problem: paper documents into digital ones.",
+      why: "His team's own topic, and it's the Vega problem in his world: paper documents into digital ones.",
       follow: "What stops clients switching?" },
     { id: "a7", g: "more", topic: "His career in trade",
       q: "What's changed most in trade over your career?",
