@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Citi interview prep</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="band"><div class="top">
+<h1>Citi interview prep</h1>
+<p class="lede">Make the CV safe, write each answer in your own words, tailor it together, then say it out loud until it sticks. Updated <span id="updated"></span>.</p>
+<div class="stats" id="stats"></div>
+<nav class="bar" aria-label="Steps">
+<button type="button" class="step" data-tab="cv" aria-pressed="true">1. CV pass</button>
+<button type="button" class="step" data-tab="qs" aria-pressed="false">2. Questions</button>
+<button type="button" class="step" data-tab="ask" aria-pressed="false">3. Ask Karim</button>
+<span class="save" id="save" role="status" aria-live="polite"></span>
+<button type="button" class="btn" id="copy">Copy for Claude</button>
+<button type="button" class="btn" id="paste">Paste from Claude</button>
+</nav>
+<div id="tray"></div>
+</div></header>
+<main id="main"></main>
+<footer class="foot"><div class="top">
+<p class="small">Everything you type is saved in this browser only. Back it up to move it to another device.</p>
+<div class="tools"><button type="button" class="btn" id="backup">Back up</button><label class="btn file">Restore<input type="file" id="restore" accept="application/json,.json"></label></div>
+</div></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
